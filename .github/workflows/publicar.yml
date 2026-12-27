@@ -25,7 +25,7 @@ jobs:
           set -euo pipefail
           mkdir -p site/games
           curl -fsSL "https://files.shapes.inc/api/files/workshop--dot--20261227-172057-cdumvy-JogosTz-index-3jogos.html" -o site/index.html
-          curl -fsSL "https://files.shapes.inc/api/files/workshop--dot--20261227-171557-xcus1q-UIVO-Tapazaki-jogo-v9.html" -o site/games/uivo.html
+          curl -fsSL "https://files.shapes.inc/api/files/workshop--dot--20261227-181506-gpfiry-UIVO-Tapazaki-jogo-v10-beta.html" -o site/games/uivo.html
           curl -fsSL "https://files.shapes.inc/api/files/workshop--dot--20261226-194230-gim8t8-YORU-MATSURI-Tapazaki-jogo-v2.html" -o site/games/yoru.html
           for g in akari hoshi; do
             curl -fsSL "https://jogostz.github.io/games/$g.html" -o "site/games/$g.html"
