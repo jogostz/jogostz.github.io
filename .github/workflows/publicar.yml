@@ -30,7 +30,7 @@ jobs:
             curl -fsSL "https://tapazagenda.github.io/jogostz/games/$g.html" -o "site/games/$g.html"
           done
           curl -fsSL "https://files.shapes.inc/api/files/workshop--dot--20261230-202239-nhsug1-IRASHAIMASE-A-Ultima-Compra.html" -o site/games/irashaimase.html
-          curl -fsSL "https://files.shapes.inc/api/files/workshop--dot--20270101-184724-14tmyt-ABISSO300-parte1-Tapazaki.html" -o site/games/abisso300.html
+          curl -fsSL "https://files.shapes.inc/api/files/workshop--dot--20270101-194348-429zl1-ABISSO300-parte1-Tapazaki.html" -o site/games/abisso300.html
           ls -l site site/games
       - name: Subir artefato do Pages
         uses: actions/upload-pages-artifact@v3
